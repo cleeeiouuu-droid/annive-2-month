@@ -1,0 +1,7 @@
+echo "# annive-2-month" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cleeeiouuu-droid/annive-2-month.git
+git push -u origin main
